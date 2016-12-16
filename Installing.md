@@ -17,6 +17,10 @@ Install CManager
 
     sudo python setup.py install
 
+Configuration Setup
+
+    sudo cmanager configure
+
 ## SCREENSHOT! ##
 
 ![Archlinux info](http://i.imgur.com/fSbDgpH.png)
